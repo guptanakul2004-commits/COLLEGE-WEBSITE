@@ -1,2 +1,7 @@
-# COLLEGE-WEBSITE
-A responsive and user-friendly college website developed using HTML5, CSS3, JavaScript, and Bootstrap. It provides information about courses, departments, faculty, admissions, facilities, events, notices, gallery, and contact details with a clean, modern, and mobile-friendly interface.
+# Bundelkhand University — Academic Website Project
+
+Unofficial multi-page frontend demo using HTML, CSS and JavaScript. Includes Home, About, Gallery, Contact, Login and Registration UI. Authentication, registration and password reset are demonstrations only; no user account is created or persisted. Do not enter real credentials.
+
+Run `python -m http.server 8080`, open http://localhost:8080. For GitHub Pages, choose Settings > Pages > Deploy from branch > main / root.
+
+Previous portfolio homepage is retained under archive/ for reference.
